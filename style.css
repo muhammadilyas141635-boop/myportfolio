@@ -148,3 +148,36 @@ section p {
     display: block;
     margin: 0 auto 20px;
 }
+/* View Project Button */
+.projects-container a {
+    display: inline-block;
+    background-color: #ff69b4;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+/* View Project Button */
+.projects-container a {
+    background-color: #00BFFF;
+    color: white;
+}
+
+.projects-container a:hover {
+    background-color: #008CBA;
+    color: white;
+}
+
+/* Visit My GitHub Profile */
+#contact a {
+    color: #00BFFF;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: #008CBA;
+    text-decoration: underline;
+}
