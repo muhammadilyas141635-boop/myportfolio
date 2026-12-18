@@ -181,3 +181,236 @@ section p {
     color: #008CBA;
     text-decoration: underline;
 }
+/* Education Section */
+
+#education {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#education h2 {
+    color: #C2185B;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+
+.education-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.education-card {
+    background: white;
+    width: 280px;
+    padding: 25px;
+    border: 2px solid #87CEEB;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.education-card h3 {
+    color: #C2185B;
+    font-size: 22px;
+}
+
+.education-card h4 {
+    color: #333;
+}
+
+.education-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.education-card span {
+    display: inline-block;
+    background: #87CEEB;
+    color: #333;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+/* Education Section */
+
+#education {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+#education h2 {
+    color: #C2185B;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.education-intro {
+    color: #333;
+    margin-bottom: 35px;
+}
+
+.education-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.education-card {
+    background: white;
+    width: 280px;
+    padding: 25px;
+    border: 2px solid #87CEEB;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.education-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.education-icon {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.education-card h3 {
+    color: #C2185B;
+    font-size: 22px;
+}
+
+.education-card h4 {
+    color: #333;
+    line-height: 1.5;
+}
+
+.education-card p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.education-card span {
+    display: inline-block;
+    background: #87CEEB;
+    color: #333;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+/* About Me Section */
+
+#about {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+#about h2 {
+    color: #C2185B;
+    font-size: 35px;
+    margin-bottom: 30px;
+}
+
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.about-card {
+    background: white;
+    max-width: 800px;
+    padding: 35px;
+    border: 2px solid #87CEEB;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.about-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 22px rgba(0,0,0,0.18);
+}
+
+.about-card h3 {
+    color: #C2185B;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.about-card p {
+    color: #333;
+    font-size: 16px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 15px;
+}
+/* Skills Section */
+
+#skills {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+#skills h2 {
+    color: #C2185B;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.skills-intro {
+    color: #333;
+    margin-bottom: 35px;
+    font-size: 17px;
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.skill-card {
+    background: white;
+    width: 250px;
+    padding: 25px;
+    border: 2px solid #87CEEB;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+}
+
+.skill-card h3 {
+    color: #C2185B;
+    margin-bottom: 20px;
+}
+
+.skill-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-list span {
+    background: #87CEEB;
+    color: #333;
+    padding: 9px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}

@@ -55,8 +55,12 @@ fetch(`https://api.github.com/users/${username}/repos?sort=updated&per_page=100`
                 repo.description || "No description available.";
 
             const language = document.createElement("p");
-            language.textContent =
-                "Language: " + (repo.language || "Not specified");
+
+const technologies = repo.language === "C#"
+    ? "C# | .NET"
+    : (repo.language || "Not specified");
+
+language.textContent = "Technologies: " + technologies;
 
             const link = document.createElement("a");
             link.href = repo.html_url;
